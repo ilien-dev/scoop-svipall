@@ -1,12 +1,12 @@
 {
-  "version": "2.9.0",
-  "description": "Local-first web scraping and captcha MCP server for AI agents",
+  "version": "2.11.0",
+  "description": "Local-first web search and web scraping MCP server for AI agents",
   "homepage": "https://github.com/illien-dev/svipall",
   "license": "AGPL-3.0-only",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/illien-dev/svipall/releases/download/v2.9.0/svipall-2.9.0-x86_64-pc-windows-msvc.zip",
-      "hash": "db0ab75620e6ea77c7dde4c40474a17abe3b1941c79df061fd009716ae591d87"
+      "url": "https://github.com/illien-dev/svipall/releases/download/v2.11.0/svipall-2.11.0-x86_64-pc-windows-msvc.zip",
+      "hash": "c3a2f2df39c4c1b04b4a8a2690b2fc2336204f8e00a9d86125189097f348d320"
     }
   },
   "bin": ["svipall.exe", "svipall-mcp.exe"],
