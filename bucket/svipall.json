@@ -1,11 +1,11 @@
 {
   "version": "2.9.0",
   "description": "Local-first web scraping and captcha MCP server for AI agents",
-  "homepage": "https://github.com/ilien-dev/svipall",
+  "homepage": "https://github.com/illien-dev/svipall",
   "license": "AGPL-3.0-only",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/ilien-dev/svipall/releases/download/v2.9.0/svipall-2.9.0-x86_64-pc-windows-msvc.zip",
+      "url": "https://github.com/illien-dev/svipall/releases/download/v2.9.0/svipall-2.9.0-x86_64-pc-windows-msvc.zip",
       "hash": "db0ab75620e6ea77c7dde4c40474a17abe3b1941c79df061fd009716ae591d87"
     }
   },
@@ -17,16 +17,16 @@
     "In Claude Code: claude mcp add svipall -- svipall-mcp"
   ],
   "checkver": {
-    "github": "https://github.com/ilien-dev/svipall"
+    "github": "https://github.com/illien-dev/svipall"
   },
   "autoupdate": {
     "architecture": {
       "64bit": {
-        "url": "https://github.com/ilien-dev/svipall/releases/download/v$version/svipall-$version-x86_64-pc-windows-msvc.zip"
+        "url": "https://github.com/illien-dev/svipall/releases/download/v$version/svipall-$version-x86_64-pc-windows-msvc.zip"
       }
     },
     "hash": {
-      "url": "https://github.com/ilien-dev/svipall/releases/download/v$version/sha256sums.txt"
+      "url": "https://github.com/illien-dev/svipall/releases/download/v$version/sha256sums.txt"
     }
   }
 }

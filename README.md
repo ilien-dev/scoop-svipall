@@ -1,10 +1,10 @@
 # scoop-svipall
 
-A [Scoop](https://scoop.sh) bucket for [Svipall](https://github.com/ilien-dev/svipall): local-first
+A [Scoop](https://scoop.sh) bucket for [Svipall](https://github.com/illien-dev/svipall): local-first
 web scraping and captcha MCP server for AI agents.
 
 ```powershell
-scoop bucket add svipall https://github.com/ilien-dev/scoop-svipall
+scoop bucket add svipall https://github.com/illien-dev/scoop-svipall
 scoop install svipall
 ```
 
@@ -24,12 +24,12 @@ Browser tiers need a Chromium-based browser. Microsoft Edge ships with Windows a
 ## How this bucket is updated
 
 `bucket/svipall.json` is generated, not hand-written. It is rendered from the release's own
-`sha256sums.txt` by [`scripts/render-packaging.sh`](https://github.com/ilien-dev/svipall/blob/main/scripts/render-packaging.sh)
+`sha256sums.txt` by [`scripts/render-packaging.sh`](https://github.com/illien-dev/svipall/blob/main/scripts/render-packaging.sh)
 in the main repository, so no checksum is ever typed twice. The template lives at
 `packaging/templates/scoop.json` there. The manifest carries `checkver` and `autoupdate`, so later
 version bumps can also come from Scoop's own excavator.
 
-Issues and pull requests belong in [ilien-dev/svipall](https://github.com/ilien-dev/svipall), not
+Issues and pull requests belong in [illien-dev/svipall](https://github.com/illien-dev/svipall), not
 here.
 
 ## Licence
